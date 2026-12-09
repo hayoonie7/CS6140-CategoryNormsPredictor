@@ -1,0 +1,10 @@
+issue_type,category,answer,row_id,details
+repeated_category_answer,geometric shape,right-angled triangle,2115,Repeated category-answer pair. Preserved pending source investigation.
+repeated_category_answer,geometric shape,right-angled triangle ,2116,Repeated category-answer pair. Preserved pending source investigation.
+missing_domain,social relationship,employer,4312,Domain is missing in the source dataset.
+missing_feature_values,,,,typicality: 3519 missing values
+missing_feature_values,,,,wordfreq.SUBTLEXUK: 3375 missing values
+missing_feature_values,,,,word.length: 3024 missing values
+missing_feature_values,,,,AoA.Kuperman: 3712 missing values
+missing_feature_values,,,,concreteness.Brysbaert: 3580 missing values
+missing_feature_values,,,,mean.RT: 4655 missing values

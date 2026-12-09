@@ -1,0 +1,40 @@
+castro_category,banks_category,castro_answer_count,banks_answer_count,overlap_count,overlap_answers
+A bird,bird,44,64,33,blue jay; canary; chicken; crow; dove; duck; eagle; emu; falcon; finch; flamingo; goose; hawk; hummingbird; mockingbird; ostrich; owl; parakeet; parrot; pelican; penguin; pigeon; raven; robin; seagull; sparrow; starling; stork; swallow; swan; turkey; vulture; woodpecker
+A carpenter’s tool,carpenter's tool,26,40,15,axe; chisel; drill; file; glue; hammer; knife; pencil; pliers; ruler; sander; saw; screw; screwdriver; wrench
+A chemical element,chemical element,27,57,22,acid; carbon; chlorine; cobalt; copper; gold; helium; hydrogen; iron; lead; magnesium; mercury; neon; nitrogen; oxygen; plutonium; potassium; radium; silver; sodium; uranium; zinc
+A color,colour,27,45,21,beige; black; blue; brown; cyan; fuchsia; gold; green; indigo; magenta; maroon; orange; pink; purple; red; silver; teal; turquoise; violet; white; yellow
+A crime,crime,25,60,16,arson; assault; battery; burglary; embezzlement; forgery; fraud; homicide; manslaughter; murder; rape; robbery; shoplifting; theft; trespassing; vandalism
+A disease,disease,30,69,19,aids; arthritis; cancer; cold; diabetes; ebola; flu; heart disease; hepatitis; herpes; hiv; leukemia; malaria; measles; mumps; plague; polio; rubella; smallpox
+A drug,drug,25,50,14,alcohol; antibiotics; aspirin; caffeine; cocaine; codeine; ecstasy; heroin; lsd; morphine; mushrooms; opiates; penicillin; speed
+A fish.,fish,38,68,19,bass; blowfish; carp; catfish; cod; dolphin; flounder; goldfish; halibut; mackerel; marlin; minnow; salmon; shark; starfish; tilapia; trout; tuna; whale
+A flower,flower,26,42,14,carnation; chrysanthemum; daffodil; daisy; dandelion; lily; marigold; orchid; pansy; petunia; poppy; rose; sunflower; tulip
+A four footed animal.,four-legged animal,42,57,29,bear; camel; cat; cheetah; cow; deer; dog; donkey; elephant; fox; frog; giraffe; goat; hamster; horse; jaguar; leopard; lion; llama; moose; mouse; pig; rabbit; raccoon; rat; sheep; tiger; wolf; zebra
+A fruit.,fruit,30,64,22,apple; apricot; banana; coconut; grape; grapefruit; kiwi; lemon; lime; mango; melon; nectarine; orange; papaya; peach; pear; pineapple; plum; strawberry; tangerine; tomato; watermelon
+A gardener’s tool.,gardening tool,32,50,17,axe; bucket; clippers; fork; hoe; hose; lawnmower; rake; saw; seeds; shears; shovel; spade; trowel; watering can; weeder; wheelbarrow
+A kitchen utensil,kitchen utensil,24,61,16,blender; bowl; butter knife; can opener; colander; fork; grater; knife; ladle; pan; peeler; spatula; spoon; tongs; whisk; wooden spoon
+A metal.,metal,16,23,13,brass; bronze; copper; gold; iron; mercury; nickel; platinum; silver; steel; tin; titanium; zinc
+A military title.,military title,14,28,12,admiral; captain; colonel; commander; corporal; general; lieutenant; major; officer; private; sergeant; soldier
+A musical instrument.,musical instrument,30,49,24,banjo; bass; bassoon; cello; clarinet; cymbal; flute; french horn; guitar; harmonica; harp; horn; keyboard; oboe; organ; piano; saxophone; triangle; trombone; trumpet; tuba; viola; violin; xylophone
+A natural earth formation.,natural landform,23,42,13,canyon; cave; cliff; desert; hill; island; lake; mountain; plain; plateau; river; valley; volcano
+A part of a building.,part of a building,34,84,19,attic; basement; bathroom; bedroom; ceiling; cement; chimney; door; entrance; floor; foyer; kitchen; living room; lobby; office; roof; stairs; wall; window
+A precious stone.,gemstone,16,20,13,amethyst; aquamarine; diamond; emerald; garnet; onyx; opal; pearl; quartz; ruby; sapphire; topaz; turquoise
+A science.,science,25,52,15,astronomy; astrophysics; biology; botany; chemistry; computer science; engineering; geology; medicine; neuroscience; oceanography; physics; political science; psychology; sociology
+A snake.,snake,22,23,9,anaconda; boa constrictor; cobra; coral; corn snake; cottonmouth; python; rattlesnake; viper
+A sport.,sport,30,84,21,archery; badminton; baseball; basketball; boxing; cricket; curling; football; golf; gymnastics; hockey; ice skating; lacrosse; rugby; running; skiing; swimming; tennis; volleyball; water polo; wrestling
+A tree.,tree,34,57,18,ash; beech; birch; cedar; cherry; elm; evergreen; fir; lemon; maple; oak; pear; pine; plum; redwood; spruce; sycamore; willow
+A type of fabric.,fabric,22,32,15,cashmere; corduroy; cotton; denim; felt; leather; linen; lycra; nylon; polyester; satin; silk; tweed; velvet; wool
+A type of fuel.,fuel,23,31,16,alcohol; butane; coal; diesel; electricity; food; gasoline; hydrogen; jet fuel; kerosene; oil; propane; rocket fuel; unleaded; wind; wood
+A type of human dwelling.,human dwelling,25,43,15,apartment; cabin; castle; cottage; high rise; hotel; house; hut; igloo; mansion; mobile home; shack; shed; teepee; tent
+A type of reading material.,reading material,24,47,15,article; blog; book; diary; flyer; journal; letter; magazine; newspaper; novel; pamphlet; paper; tablet; textbook; website
+A type of vehicle,vehicle,31,49,16,ambulance; bicycle; boat; bus; car; helicopter; jeep; scooter; ship; sports car; taxi; tractor; train; truck; van; wagon
+A unit of distance.,unit of length,11,28,4,foot; light year; mile; yard
+A unit of time.,unit of time,14,22,3,century; era; nanosecond
+A vegetable,vegetable,32,48,16,asparagus; broccoli; cabbage; carrot; cauliflower; cucumber; eggplant; kale; lettuce; onion; potato; radish; spinach; tomato; turnip; zucchini
+A weapon.,weapon,33,61,20,axe; baseball bat; baton; bomb; bow and arrow; club; crossbow; dagger; gun; hammer; knife; mace; machete; rifle; rock; shotgun; spear; sword; tank; taser
+A weather phenomenon.,weather,27,58,12,blizzard; cyclone; drought; fog; hail; hurricane; lightning; sleet; snow; thunder; tornado; tsunami
+An alcoholic beverage.,alcoholic drink,22,66,14,ale; beer; brandy; champagne; cider; cocktail; gin; martini; moonshine; rum; tequila; vodka; whiskey; wine
+An article of clothing.,clothing,35,98,27,belt; blouse; boots; bra; coat; dress; gloves; hat; jacket; jeans; leggings; pants; scarf; shirt; shoes; shorts; skirt; socks; suit; sweater; sweatshirt; t shirt; tank top; tie; trousers; underwear; vest
+An article of furniture.,furniture,26,45,12,bed; bookcase; cabinet; chair; coffee table; desk; lamp; mirror; ottoman; rocking chair; stool; table
+An herb.,herb,25,32,18,basil; bay leaf; cinnamon; coriander; dill; garlic; lavender; lemongrass; mint; oregano; parsley; pepper; rosemary; sage; salt; tarragon; thyme; turmeric
+An insect.,insect,28,47,21,ant; bee; beetle; butterfly; caterpillar; centipede; cockroach; cricket; dragonfly; flea; fly; grasshopper; millipede; mosquito; moth; praying mantis; spider; termite; wasp; worm; yellow jacket
+An occupation or profession.,profession,42,110,28,accountant; actor; artist; banker; bus driver; carpenter; cashier; ceo; chef; dentist; doctor; electrician; engineer; firefighter; lawyer; manager; musician; nurse; pilot; plumber; politician; professor; scientist; secretary; surgeon; teacher; truck driver; writer

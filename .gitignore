@@ -1,0 +1,19 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows metadata
+*:Zone.Identifier
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/

@@ -1,0 +1,71 @@
+castro_category,final_banks_category,mapping_status,castro_answer_count,banks_answer_count,overlap_count,overlap_pct_of_castro,overlap_answers,mapping_notes
+A bird,bird,normalized_match,44.0,64.0,33.0,75.0,blue jay; canary; chicken; crow; dove; duck; eagle; emu; falcon; finch; flamingo; goose; hawk; hummingbird; mockingbird; ostrich; owl; parakeet; parrot; pelican; penguin; pigeon; raven; robin; seagull; sparrow; starling; stork; swallow; swan; turkey; vulture; woodpecker,
+A building for religious services,religious building,approved,,,,,,Semantic match with religious building; answer overlap not yet calculated.
+A carpenter’s tool,carpenter's tool,normalized_match,26.0,40.0,15.0,57.69,axe; chisel; drill; file; glue; hammer; knife; pencil; pliers; ruler; sander; saw; screw; screwdriver; wrench,
+A chemical element,chemical element,normalized_match,27.0,57.0,22.0,81.48,acid; carbon; chlorine; cobalt; copper; gold; helium; hydrogen; iron; lead; magnesium; mercury; neon; nitrogen; oxygen; plutonium; potassium; radium; silver; sodium; uranium; zinc,
+A city,,unmatched,,,,,,No approved Banks & Connell category match.
+A college or university,,unmatched,,,,,,No approved Banks & Connell category match.
+A color,colour,normalized_match,27.0,45.0,21.0,77.78,beige; black; blue; brown; cyan; fuchsia; gold; green; indigo; magenta; maroon; orange; pink; purple; red; silver; teal; turquoise; violet; white; yellow,
+A country,,unmatched,,,,,,No approved Banks & Connell category match.
+A crime,crime,normalized_match,25.0,60.0,16.0,64.0,arson; assault; battery; burglary; embezzlement; forgery; fraud; homicide; manslaughter; murder; rape; robbery; shoplifting; theft; trespassing; vandalism,
+A disease,disease,normalized_match,30.0,69.0,19.0,63.33,aids; arthritis; cancer; cold; diabetes; ebola; flu; heart disease; hepatitis; herpes; hiv; leukemia; malaria; measles; mumps; plague; polio; rubella; smallpox,
+A drug,drug,normalized_match,25.0,50.0,14.0,56.0,alcohol; antibiotics; aspirin; caffeine; cocaine; codeine; ecstasy; heroin; lsd; morphine; mushrooms; opiates; penicillin; speed,
+A female first name.,,unmatched,,,,,,No approved Banks & Connell category match.
+A fish.,fish,normalized_match,38.0,68.0,19.0,50.0,bass; blowfish; carp; catfish; cod; dolphin; flounder; goldfish; halibut; mackerel; marlin; minnow; salmon; shark; starfish; tilapia; trout; tuna; whale,
+A flower,flower,normalized_match,26.0,42.0,14.0,53.85,carnation; chrysanthemum; daffodil; daisy; dandelion; lily; marigold; orchid; pansy; petunia; poppy; rose; sunflower; tulip,
+A football penalty.,,unmatched,,,,,,No approved Banks & Connell category match.
+A football position,,unmatched,,,,,,No approved Banks & Connell category match.
+A football team name.,,unmatched,,,,,,No approved Banks & Connell category match.
+A four footed animal.,four-legged animal,approved,42.0,57.0,29.0,69.05,bear; camel; cat; cheetah; cow; deer; dog; donkey; elephant; fox; frog; giraffe; goat; hamster; horse; jaguar; leopard; lion; llama; moose; mouse; pig; rabbit; raccoon; rat; sheep; tiger; wolf; zebra,
+A fruit.,fruit,normalized_match,30.0,64.0,22.0,73.33,apple; apricot; banana; coconut; grape; grapefruit; kiwi; lemon; lime; mango; melon; nectarine; orange; papaya; peach; pear; pineapple; plum; strawberry; tangerine; tomato; watermelon,
+A gardener’s tool.,gardening tool,approved,32.0,50.0,17.0,53.12,axe; bucket; clippers; fork; hoe; hose; lawnmower; rake; saw; seeds; shears; shovel; spade; trowel; watering can; weeder; wheelbarrow,
+A kind of money.,,unmatched,,,,,,No approved Banks & Connell category match.
+A kitchen utensil,kitchen utensil,normalized_match,24.0,61.0,16.0,66.67,blender; bowl; butter knife; can opener; colander; fork; grater; knife; ladle; pan; peeler; spatula; spoon; tongs; whisk; wooden spoon,
+A liquid,,unmatched,,,,,,No approved Banks & Connell category match.
+A male first name.,,unmatched,,,,,,No approved Banks & Connell category match.
+A member of the clergy,,unmatched,,,,,,No approved Banks & Connell category match.
+A metal.,metal,normalized_match,16.0,23.0,13.0,81.25,brass; bronze; copper; gold; iron; mercury; nickel; platinum; silver; steel; tin; titanium; zinc,
+A military title.,military title,normalized_match,14.0,28.0,12.0,85.71,admiral; captain; colonel; commander; corporal; general; lieutenant; major; officer; private; sergeant; soldier,
+A musical instrument.,musical instrument,normalized_match,30.0,49.0,24.0,80.0,banjo; bass; bassoon; cello; clarinet; cymbal; flute; french horn; guitar; harmonica; harp; horn; keyboard; oboe; organ; piano; saxophone; triangle; trombone; trumpet; tuba; viola; violin; xylophone,
+A natural earth formation.,natural landform,approved,23.0,42.0,13.0,56.52,canyon; cave; cliff; desert; hill; island; lake; mountain; plain; plateau; river; valley; volcano,
+A non-alcoholic beverage,,unmatched,,,,,,No approved Banks & Connell category match.
+A part of a building.,part of a building,normalized_match,34.0,84.0,19.0,55.88,attic; basement; bathroom; bedroom; ceiling; cement; chimney; door; entrance; floor; foyer; kitchen; living room; lobby; office; roof; stairs; wall; window,
+A part of speech,,unmatched,,,,,,No approved Banks & Connell category match.
+A part of the human body,,unmatched,,,,,,No approved Banks & Connell category match.
+A precious stone.,gemstone,approved,16.0,20.0,13.0,81.25,amethyst; aquamarine; diamond; emerald; garnet; onyx; opal; pearl; quartz; ruby; sapphire; topaz; turquoise,
+A relative.,,unmatched,,,,,,No approved Banks & Connell category match.
+A science.,science,normalized_match,25.0,52.0,15.0,60.0,astronomy; astrophysics; biology; botany; chemistry; computer science; engineering; geology; medicine; neuroscience; oceanography; physics; political science; psychology; sociology,
+A snake.,snake,normalized_match,22.0,23.0,9.0,40.91,anaconda; boa constrictor; cobra; coral; corn snake; cottonmouth; python; rattlesnake; viper,
+A sport.,sport,normalized_match,30.0,84.0,21.0,70.0,archery; badminton; baseball; basketball; boxing; cricket; curling; football; golf; gymnastics; hockey; ice skating; lacrosse; rugby; running; skiing; swimming; tennis; volleyball; water polo; wrestling,
+A state.,,unmatched,,,,,,No approved Banks & Connell category match.
+A substance for flavoring food.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing made of wood.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing taken from a burning home.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing that flies.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing that is green.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing that makes noise.,,unmatched,,,,,,No approved Banks & Connell category match.
+A thing women wear.,,unmatched,,,,,,No approved Banks & Connell category match.
+A toy.,,unmatched,,,,,,No approved Banks & Connell category match.
+A tree.,tree,normalized_match,34.0,57.0,18.0,52.94,ash; beech; birch; cedar; cherry; elm; evergreen; fir; lemon; maple; oak; pear; pine; plum; redwood; spruce; sycamore; willow,
+A type of car.,,unmatched,,,,,,No approved Banks & Connell category match.
+A type of dance.,,unmatched,,,,,,No approved Banks & Connell category match.
+A type of fabric.,fabric,approved,22.0,32.0,15.0,68.18,cashmere; corduroy; cotton; denim; felt; leather; linen; lycra; nylon; polyester; satin; silk; tweed; velvet; wool,
+A type of footwear.,,unmatched,,,,,,No approved Banks & Connell category match.
+A type of fuel.,fuel,approved,23.0,31.0,16.0,69.57,alcohol; butane; coal; diesel; electricity; food; gasoline; hydrogen; jet fuel; kerosene; oil; propane; rocket fuel; unleaded; wind; wood,
+A type of human dwelling.,human dwelling,approved,25.0,43.0,15.0,60.0,apartment; cabin; castle; cottage; high rise; hotel; house; hut; igloo; mansion; mobile home; shack; shed; teepee; tent,
+A type of music.,,unmatched,,,,,,No approved Banks & Connell category match.
+A type of reading material.,reading material,approved,24.0,47.0,15.0,62.5,article; blog; book; diary; flyer; journal; letter; magazine; newspaper; novel; pamphlet; paper; tablet; textbook; website,
+A type of ship or boat.,,unmatched,,,,,,No approved Banks & Connell category match.
+A type of vehicle,vehicle,approved,31.0,49.0,16.0,51.61,ambulance; bicycle; boat; bus; car; helicopter; jeep; scooter; ship; sports car; taxi; tractor; train; truck; van; wagon,Vehicle is broader than type of car; retain scope distinction.
+A unit of distance.,unit of length,approved,11.0,28.0,4.0,36.36,foot; light year; mile; yard,
+A unit of time.,unit of time,normalized_match,14.0,22.0,3.0,21.43,century; era; nanosecond,
+A vegetable,vegetable,normalized_match,32.0,48.0,16.0,50.0,asparagus; broccoli; cabbage; carrot; cauliflower; cucumber; eggplant; kale; lettuce; onion; potato; radish; spinach; tomato; turnip; zucchini,
+A weapon.,weapon,normalized_match,33.0,61.0,20.0,60.61,axe; baseball bat; baton; bomb; bow and arrow; club; crossbow; dagger; gun; hammer; knife; mace; machete; rifle; rock; shotgun; spear; sword; tank; taser,
+A weather phenomenon.,weather,needs_review,27.0,58.0,12.0,44.44,blizzard; cyclone; drought; fog; hail; hurricane; lightning; sleet; snow; thunder; tornado; tsunami,
+An alcoholic beverage.,alcoholic drink,approved,22.0,66.0,14.0,63.64,ale; beer; brandy; champagne; cider; cocktail; gin; martini; moonshine; rum; tequila; vodka; whiskey; wine,
+An article of clothing.,clothing,approved,35.0,98.0,27.0,77.14,belt; blouse; boots; bra; coat; dress; gloves; hat; jacket; jeans; leggings; pants; scarf; shirt; shoes; shorts; skirt; socks; suit; sweater; sweatshirt; t shirt; tank top; tie; trousers; underwear; vest,
+An article of furniture.,furniture,approved,26.0,45.0,12.0,46.15,bed; bookcase; cabinet; chair; coffee table; desk; lamp; mirror; ottoman; rocking chair; stool; table,
+An elective office.,,unmatched,,,,,,No approved Banks & Connell category match.
+An herb.,herb,normalized_match,25.0,32.0,18.0,72.0,basil; bay leaf; cinnamon; coriander; dill; garlic; lavender; lemongrass; mint; oregano; parsley; pepper; rosemary; sage; salt; tarragon; thyme; turmeric,
+An insect.,insect,normalized_match,28.0,47.0,21.0,75.0,ant; bee; beetle; butterfly; caterpillar; centipede; cockroach; cricket; dragonfly; flea; fly; grasshopper; millipede; mosquito; moth; praying mantis; spider; termite; wasp; worm; yellow jacket,
+An occupation or profession.,profession,approved,42.0,110.0,28.0,66.67,accountant; actor; artist; banker; bus driver; carpenter; cashier; ceo; chef; dentist; doctor; electrician; engineer; firefighter; lawyer; manager; musician; nurse; pilot; plumber; politician; professor; scientist; secretary; surgeon; teacher; truck driver; writer,

@@ -1,0 +1,71 @@
+castro_category,banks_connell_category,match_status,candidate_manual_match,review_status
+A bird,bird,matched,,normalized_match
+A building for religious services,,unmatched,religious building,approved
+A carpenter’s tool,carpenter's tool,matched,,normalized_match
+A chemical element,chemical element,matched,,normalized_match
+A city,,unmatched,,unmatched
+A college or university,,unmatched,,unmatched
+A color,colour,matched,,normalized_match
+A country,,unmatched,,unmatched
+A crime,crime,matched,,normalized_match
+A disease,disease,matched,,normalized_match
+A drug,drug,matched,,normalized_match
+A female first name.,,unmatched,,unmatched
+A fish.,fish,matched,,normalized_match
+A flower,flower,matched,,normalized_match
+A football penalty.,,unmatched,,unmatched
+A football position,,unmatched,,unmatched
+A football team name.,,unmatched,,unmatched
+A four footed animal.,,unmatched,four-legged animal,approved
+A fruit.,fruit,matched,,normalized_match
+A gardener’s tool.,,unmatched,gardening tool,approved
+A kind of money.,,unmatched,,unmatched
+A kitchen utensil,kitchen utensil,matched,,normalized_match
+A liquid,,unmatched,,unmatched
+A male first name.,,unmatched,,unmatched
+A member of the clergy,,unmatched,,unmatched
+A metal.,metal,matched,,normalized_match
+A military title.,military title,matched,,normalized_match
+A musical instrument.,musical instrument,matched,,normalized_match
+A natural earth formation.,,unmatched,natural landform,approved
+A non-alcoholic beverage,,unmatched,,unmatched
+A part of a building.,part of a building,matched,,normalized_match
+A part of speech,,unmatched,,unmatched
+A part of the human body,,unmatched,,unmatched
+A precious stone.,,unmatched,gemstone,approved
+A relative.,,unmatched,,unmatched
+A science.,science,matched,,normalized_match
+A snake.,snake,matched,,normalized_match
+A sport.,sport,matched,,normalized_match
+A state.,,unmatched,,unmatched
+A substance for flavoring food.,,unmatched,,unmatched
+A thing made of wood.,,unmatched,,unmatched
+A thing taken from a burning home.,,unmatched,,unmatched
+A thing that flies.,,unmatched,,unmatched
+A thing that is green.,,unmatched,,unmatched
+A thing that makes noise.,,unmatched,,unmatched
+A thing women wear.,,unmatched,,unmatched
+A toy.,,unmatched,,unmatched
+A tree.,tree,matched,,normalized_match
+A type of car.,,unmatched,,unmatched
+A type of dance.,,unmatched,,unmatched
+A type of fabric.,,unmatched,fabric,approved
+A type of footwear.,,unmatched,,unmatched
+A type of fuel.,,unmatched,fuel,approved
+A type of human dwelling.,,unmatched,human dwelling,approved
+A type of music.,,unmatched,,unmatched
+A type of reading material.,,unmatched,reading material,approved
+A type of ship or boat.,,unmatched,,unmatched
+A type of vehicle,,unmatched,vehicle,approved
+A unit of distance.,,unmatched,unit of length,approved
+A unit of time.,unit of time,matched,,normalized_match
+A vegetable,vegetable,matched,,normalized_match
+A weapon.,weapon,matched,,normalized_match
+A weather phenomenon.,,unmatched,weather,needs_review
+An alcoholic beverage.,,unmatched,alcoholic drink,approved
+An article of clothing.,,unmatched,clothing,approved
+An article of furniture.,,unmatched,furniture,approved
+An elective office.,,unmatched,,unmatched
+An herb.,herb,matched,,normalized_match
+An insect.,insect,matched,,normalized_match
+An occupation or profession.,,unmatched,profession,approved
