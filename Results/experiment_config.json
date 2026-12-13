@@ -16,24 +16,18 @@
     "lexical_features": [
         "answer_char_count",
         "answer_token_count",
-        "wordfreq.SUBTLEXUK",
-        "AoA.Kuperman",
-        "concreteness.Brysbaert",
         "Lg10WF",
         "Lg10CD"
     ],
     "enhanced_features": [
         "answer_char_count",
         "answer_token_count",
-        "wordfreq.SUBTLEXUK",
-        "AoA.Kuperman",
-        "concreteness.Brysbaert",
         "Lg10WF",
         "Lg10CD",
         "semantic_similarity"
     ],
     "embedding_model": "all-MiniLM-L6-v2",
-    "selected_enhanced_model": "Random Forest",
+    "selected_enhanced_model": "Gradient Boosting",
     "selection_metric": "Mean Log MAE",
     "models": {
         "Mean Baseline": {
