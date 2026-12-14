@@ -1,0 +1,9 @@
+setup,log_MAE,spearman_in_category
+"Random Forest, all 8 features (as reported)",0.311,0.8
+word-frequency baseline (SUBTLEX-UK + missing flag),0.37,0.827
+"Only the 'SUBTLEX-UK is missing' flag, nothing else",0.382,0.848
+"Leak-free features, Random Forest",0.638,0.365
+"Leak-free features, Ridge",0.624,0.478
+"Leak-free features + semantic similarity, Ridge",0.623,0.472
+"Leak-free features + semantic similarity, Random Forest",0.628,0.408
+"Semantic similarity only, Ridge",0.693,0.328
